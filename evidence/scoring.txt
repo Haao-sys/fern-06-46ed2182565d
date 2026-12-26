@@ -1,0 +1,7 @@
+Unedited master => REJECT | Count is not fixed at 69 | Pitch or axis is wrong | Check input mesh and count before evaluation
+Count without pitch => REJECT | Pitch or axis is wrong | Outside X limits miss 0.1 mm tolerance
+Reference edit => PASS 
+Moved first rib 1 mm => REJECT | Original transforms changed | Outside X limits miss 0.1 mm tolerance
+Disabled for render => REJECT | Stack or object hidden
+Restored reference edit => PASS 
+PASS: 6 scoring cases. No disk writes.

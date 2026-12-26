@@ -1,0 +1,13 @@
+Blender 4.5.18 LTS file Fern06.blend
+SHA256 c0a9b664c54c9345146d4cac0a70e84e54a6f426258d2f12dc7166ad515ce131
+Collections 11 Objects 2209 Materials 49
+By object type {'CAMERA': 6, 'CURVE': 659, 'EMPTY': 159, 'FONT': 78, 'LIGHT': 19, 'MESH': 1288}
+Live modifiers {'ARRAY': 27, 'BEVEL': 348, 'SOLIDIFY': 140, 'WEIGHTED_NORMAL': 348}
+Cameras 01 | Welcome, 02 | Banquette, 03 | Morning table, 04 | Counter, 05 | Groupheads, 06 | West windows
+External resource files / linked libraries: 0 / 0
+Before: 83 ribs; constant X step 0.057599999 m; evaluated X limits (-2.8425, 1.919701) m; 17928 vertices
+Negative control: Count alone moves the right edge by 806.400 mm
+Edit: 69 ribs; constant X step 0.069458820 m; evaluated X limits (-2.8425, 1.919699) m; 14904 vertices
+Largest edge displacement 0.002384 mm, threshold 0.1 mm
+Independent hierarchy test: 70 deg swing, glass XY from hinge [mm] 161.947 444.944 static jamb and neighbouring glazing
+PASS: self-contained, editable, reversible, disk hash unchanged.
